@@ -1,0 +1,10 @@
+func checkIspre()->Bool{
+    let title :String="hello"
+    if title=="hi"{
+        return true
+    } else {
+        return false
+    }
+
+}
+print("\(checkIspre())")

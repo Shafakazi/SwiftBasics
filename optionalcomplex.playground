@@ -1,0 +1,128 @@
+var userisnew: Bool? = true
+var userDidCompleteOnboarding: Bool? = false
+var userfav: String? = "Inception"
+
+// MARK: - Function using if-let
+func checkUser2() -> Bool {
+    if let userisnew = userisnew,
+       let userDidCompleteOnboarding = userDidCompleteOnboarding,
+       let userfav = userfav {
+        
+        return getUser(
+            userisnew: userisnew,
+            userDidCompleteOnboarding: userDidCompleteOnboarding,
+            userfav: userfav
+        )
+    } else {
+        return false
+    }
+}
+
+// MARK: - Function using guard-let
+func checkUseris() -> Bool {
+    guard let userisnew = userisnew,
+          let userDidCompleteOnboarding = userDidCompleteOnboarding,
+          let userfav = userfav else {
+        return false
+    }
+    
+    return getUser(
+        userisnew: userisnew,
+        userDidCompleteOnboarding: userDidCompleteOnboarding,
+        userfav: userfav
+    )
+}
+
+// MARK: - Helper function
+func getUser(userisnew: Bool, userDidCompleteOnboarding: Bool, userfav: String) -> Bool {
+    if userisnew && userDidCompleteOnboarding {
+        print("User favorite movie: \(userfav)")
+        return true
+    }
+    return false
+}
+
+// MARK: - Layered if-let example
+func checkUser3() -> Bool {
+    if let userisnew = userisnew {
+        if let userDidCompleteOnboarding = userDidCompleteOnboarding {
+            if let userfav = userfav {
+                return getUser(
+                    userisnew: userisnew,
+                    userDidCompleteOnboarding: userDidCompleteOnboarding,
+                    userfav: userfav
+                )
+            } else {
+                return false
+            }
+        } else {
+            return false
+        }
+    } else {
+        return false
+    }
+}
+//layered guard statement 
+func checkuser4()-> Bool{
+    guard let userisnew=userisnew else{
+        return false
+
+    }
+    guard let userDidCompleteOnboarding=userDidCompleteOnboarding else{
+        return false
+    }
+    guard let userfav=userfav else{
+        return false
+    }
+    return getUser(
+         userisnew: userisnew,
+                    userDidCompleteOnboarding: userDidCompleteOnboarding,
+                    userfav: userfav
+    )
+
+    }
+
+
+// MARK: - Test calls
+print(checkUser2())   // false
+print(checkUseris())  // false
+print(checkUser3())   // false
+print(checkuser4())
+
+//optional chanining
+
+func getUsername()->String{
+    return "test"
+}
+func getTitle()->String{
+    return "title"
+}
+func getUserData()->(Int?, Int, Int){
+
+    let username:String? = getUsername()
+    //it willget count if username is not nil
+    var count1: Int? = username?.count
+
+    let title: String = getTitle()
+    //i will get count always 
+    var count2 = title.count
+
+
+//if username a value and first character in username has value then return value of islowercase
+//optional chainig
+   // let firstcharacterIsLowercased=username?.first?.isLowercase ?? false
+//if will get count because i know 100% that username is notnil
+//this wil crash your application if username is nil
+    let count3: Int=username!.count
+
+    return (count1, count2, count3)
+   
+}
+print(getUserData())
+
+
+
+//safely unwrap an optional 
+//nil coalscing
+//if-let
+//guard

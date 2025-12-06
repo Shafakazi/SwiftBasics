@@ -1,0 +1,14 @@
+import Foundation
+
+// Get current date and time
+let now = Date()
+print("Current Date & Time: \(now)")
+
+// Work with URLs
+if let url = URL(string: "https://www.apple.com") {
+    print("Valid URL: \(url)")
+}
+
+// Generate a UUID
+let id = UUID()
+print("Random UUID: \(id)")

@@ -1,0 +1,12 @@
+
+func doSomething()-> String {
+    let title:String="hello"
+
+    if title == "Avengers"{
+        return "This is avengers"
+    } else {
+        return "This is not avengers"
+    }
+}
+let newValue=doSomething()
+print(newValue)

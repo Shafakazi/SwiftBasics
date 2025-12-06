@@ -1,0 +1,8 @@
+var userIspre: Bool?=nil
+func checkIfUserIspre()-> Bool?{
+    return userIspre
+}
+func checkIfUserpre2()->Bool{
+    return userIspre ?? false 
+}
+let ispre=checkIfUserIspre()

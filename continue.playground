@@ -1,0 +1,12 @@
+import Foundation
+
+let arr = [11, 12, 23, -4, 88, 92, 34, 2]
+
+for x in arr {
+   if x == -4 {
+    
+      
+      continue
+   }
+   print("Value: \(x)")
+}

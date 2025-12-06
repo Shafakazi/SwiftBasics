@@ -1,0 +1,3 @@
+let student = (name: "Mona", marks: (math: 85, science: 90))
+print(student.name)            
+print(student.marks)      

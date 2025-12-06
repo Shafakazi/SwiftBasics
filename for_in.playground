@@ -1,0 +1,10 @@
+import Foundation
+
+let numbers = [3, 5, 76]
+
+// Using the underscore to ignore the values
+for _ in numbers {
+
+   // Following code will execute in each iteration
+   print("Hello!! for-in loop!")
+}

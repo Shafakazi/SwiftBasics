@@ -1,0 +1,7 @@
+import Foundation
+print("Learn Swift!")
+var x = 10
+var y = 23
+print("\(x) and \(y)")
+print("Swift, Programming Language", terminator: "*")
+print("Swift Programming Language")

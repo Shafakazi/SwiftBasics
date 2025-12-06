@@ -1,0 +1,10 @@
+import Foundation
+
+var userIsPre: Bool=false
+if userIsPre==true{
+    print("User is a premium user")
+    
+}
+else{
+    print("User is not a premium user")
+}

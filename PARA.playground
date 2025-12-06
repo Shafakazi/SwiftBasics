@@ -1,0 +1,12 @@
+struct Student {
+    var name: String
+    var age: Int
+    
+    init(name: String, age: Int) {  // local names
+        self.name = name
+        self.age = age
+    }
+}
+
+let s1 = Student(name: "Aman", age: 20) // external names used here
+print(s1)

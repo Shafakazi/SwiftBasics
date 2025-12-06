@@ -1,0 +1,16 @@
+import Foundation
+let greeting : String = "Hello, playground"
+let myTitle=greeting
+
+let mySecondItem: Bool=true
+let myThirdItem: Bool=false
+
+let myFifthItem: Bool=true
+
+
+let myFirstDate: Date=Date()
+
+let myFirstNumber: Int=1
+let mySecondNumber: Double=2.0
+
+let myThirdNumber: Float=3.0

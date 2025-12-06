@@ -1,0 +1,9 @@
+func doSomething(){
+    let title:String="hello"
+    guard title=="hi" else{
+        print("Not hi")
+        return
+    }
+    print("hei")
+}
+doSomething()

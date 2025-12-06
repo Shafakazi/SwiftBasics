@@ -1,0 +1,20 @@
+import Foundation
+
+
+
+//Immutable struct = all let constant = not mutable = Connit mutate it
+struct UserModel {
+    let name: String
+    let is Premium: Bool
+}
+
+var user1: UserModel = UserModel(name:" Nick", isPreminum:false)
+
+func markUserAspreminum(){
+    print(user1)
+    
+    user1=UserModel(name: user1.now, isPreminum: true )
+    print(user1)
+}
+
+markUserAsPreminum()

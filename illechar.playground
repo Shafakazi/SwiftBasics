@@ -1,0 +1,6 @@
+import Foundation
+
+// Following is illegal in Swift 
+let char: Character = "AB"
+
+print("Value of char \(char)")

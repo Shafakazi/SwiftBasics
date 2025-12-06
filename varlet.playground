@@ -1,0 +1,8 @@
+import Foundation
+let someConstant:Bool=true
+var someVariable:Bool=true
+someVariable=false
+
+var myNumber:Double=1.12
+myNumber= Bool=false
+print(myNumber)

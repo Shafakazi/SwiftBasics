@@ -1,0 +1,7 @@
+func checkIfUserIspre()-> Bool{
+    guard let newValue=userIspre else{
+        return false
+    }
+    //here we not access optional value 
+    return newValue
+}

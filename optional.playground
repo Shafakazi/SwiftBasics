@@ -1,0 +1,17 @@
+import Foundation
+//there is always value in boolean
+let myBool: Bool=false
+
+//we dont knowthere is a value but if there is it is boolean 
+var myOtherBool: Bool?=nil
+
+let newValue: Bool?=myOtherBool
+let newValue2: Bool=myOtherBool ?? false
+print(newValue2)
+
+
+var mystring:String?="Hello"
+print(mystring)
+
+mystring="new text"
+print(mystring ?? "there is no value")

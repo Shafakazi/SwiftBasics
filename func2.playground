@@ -1,0 +1,18 @@
+func checkUserStatus(didCompleteOnboarding: Bool, profileIsCreated: Bool) -> String {
+    if didCompleteOnboarding && profileIsCreated {
+        return "User is active"
+    } else if didCompleteOnboarding {
+        return "Profile not created"
+    } else {
+        return "Onboarding incomplete"
+    }
+}
+
+
+var userDidCompleteOnboarding: Bool = true
+var userProfileIsCreated: Bool = true
+
+let status = checkUserStatus(didCompleteOnboarding: userDidCompleteOnboarding,
+                             profileIsCreated: userProfileIsCreated)
+
+print(status)

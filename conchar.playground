@@ -1,0 +1,9 @@
+import Foundation
+
+let str = "Swift"
+let char: Character = "#"
+
+// Concatenating string with character using + operator
+let concatenatedStr = str + String(char)
+
+print(concatenatedStr)

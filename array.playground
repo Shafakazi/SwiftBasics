@@ -1,0 +1,2 @@
+var someInts = Array(repeating: "Swift", count: 4)
+print(someInts)

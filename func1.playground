@@ -1,0 +1,17 @@
+import Foundation
+func myFirstFunc(){
+    print("My")
+}
+myFirstFunc()
+
+
+func getUsername()->String{
+    let username="nick"
+    return username
+}
+
+
+func checkIsPre() -> String{
+
+    return getUsername()
+}

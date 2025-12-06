@@ -1,0 +1,48 @@
+import Foundation
+
+var userName: String="hello"
+var userispre: Bool=false
+var userisnew: Bool=true
+
+func getusername()->String{
+    return userName
+}
+func getuserpre()->Bool{
+    return userispre
+}
+
+func getuserinfo()->String{
+    let name=getusername()
+    let _=getuserpre()
+
+    return name
+}
+//tuple combine mutiple of piece of data
+func getuserinfo2()->(String, Bool){
+    let name=getusername()
+    let ispre=getuserpre()
+    return (name,ispre)
+}
+
+var userdata1: String=userName
+var userdata2:(String , Bool , Bool)=(userName, userispre,userisnew)
+
+let info1=getuserinfo2()
+
+func getuserinfo3()->(name:String , ispre:Bool){
+    let name=getusername()
+    let ispre=getuserpre()
+
+    return (name, ispre)
+}
+let info2=getuserinfo3()
+let name2=info2.name
+func getinfo4()->(name:String , isprev:Bool, isnew:Bool){
+    return (userName,userispre,userisnew)
+}
+func dosomethingwith(info:(name:String,isprev:Bool,isnew:Bool)){
+    print("Name: \(info.name), Previous: \(info.isprev), New: \(info.isnew)")
+
+}
+let info=getinfo4()
+dosomethingwith(info: info)
